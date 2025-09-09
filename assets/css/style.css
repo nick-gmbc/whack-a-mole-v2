@@ -1,0 +1,11 @@
+.mole {
+    width: 100px;
+    visibility:hidden;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+ width: 80%;
+}
+
